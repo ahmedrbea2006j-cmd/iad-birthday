@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>أمنيات عيد الميلاد</title>
+
+  <!-- The same two things the first page loads: the font and the stylesheet. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- The same ten pieces of confetti as the first page. -->
+  <div class="confetti" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <main class="sheet">
+    <span class="tape tape--right" aria-hidden="true"></span>
+    <span class="tape tape--left" aria-hidden="true"></span>
+
+    <!-- The top navigation. The tab of the page you are on has class="is-active". -->
+    <nav class="topnav" aria-label="صفحات المشروع">
+      <ul class="tabs">
+        <li><a class="tab" href="index.html">البطاقة</a></li>
+        <li><a class="tab is-active" href="wishes.html" aria-current="page">الأمنيات</a></li>
+      </ul>
+    </nav>
+
+    <p class="kicker">ورقة تانية من نفس البطاقة</p>
+
+    <h1 class="greeting">
+      اكتب أمنيتك
+      <!-- Change the name here too, to keep the two pages matching. -->
+      <span class="name">لأحمد</span>
+    </h1>
+
+    <p class="wish">لو حابب تقول حاجة، سيبها مكتوبة على الورق.</p>
+
+    <!-- A normal HTML form: two fields and a button. No JavaScript. -->
+    <form class="form" id="wish-form">
+      <div class="field">
+        <label for="visitor">اسمك</label>
+        <input id="visitor" name="visitor" type="text" placeholder="اكتب اسمك">
+      </div>
+
+      <div class="field">
+        <label for="wish-text">أمنيتك</label>
+        <textarea id="wish-text" name="wish" rows="3" placeholder="اكتب أمنيتك هنا..."></textarea>
+      </div>
+
+      <button class="button" type="submit">ابعت الأمنية</button>
+
+      <p class="form-note">الأمنية بتتحفظ على الجهاز ده بس، في المتصفح. مفيش سيرفر.</p>
+    </form>
+
+    <h2 class="group-label">أمنيات وصلت قبل كده</h2>
+
+    <ul class="wish-list" id="wish-list">
+      <li class="wish-item">
+        <p>كل سنة وانت طيب، ويارب السنة الجاية تبقى أحلى من اللي فاتت.</p>
+        <span>— سارة</span>
+      </li>
+      <li class="wish-item">
+        <p>أجمل حاجة فيك إنك بتضحك الناس من غير مجهود.</p>
+        <span>— محمد</span>
+      </li>
+      <li class="wish-item">
+        <p>عقبال ما نشوفك مبسوط في كل حاجة نفسك فيها.</p>
+        <span>— نور</span>
+      </li>
+      <li class="wish-item">
+        <p>أمنيتي ليك: راحة بال، وصحة، ووقت كفاية للناس اللي بتحبهم.</p>
+        <span>— مريم</span>
+      </li>
+    </ul>
+
+    <nav class="tags">
+      <a class="tag" href="index.html">ارجع للبطاقة</a>
+    </nav>
+  </main>
+
+  <p class="footer">صفحة HTML و CSS و JavaScript، من غير أي حاجة زيادة.</p>
+
+  <!-- The only script in the project. -->
+  <script src="script.js"></script>
+</body>
+</html>
