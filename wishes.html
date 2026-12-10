@@ -42,12 +42,9 @@
 
     <p class="wish">لو حابب تقول حاجة، سيبها مكتوبة على الورق.</p>
 
-    <!-- The form sends the two answers straight to Ahmed's own Google Form.
-         The names entry.2005620554 and entry.1045781291 are that form's two fields. -->
-    <form class="form" id="wish-form"
-          action="https://docs.google.com/forms/d/e/1FAIpQLSenxKNClTZHu9IE5XAOcfikJsTHiFlwQVwfyZw5Qv56L0LPzA/formResponse"
-          method="POST"
-          target="wish-target">
+    <!-- The form. Its two fields carry the two field names of Ahmed's own Google Form,
+         so the answer goes to his account and nobody else can read it. -->
+    <form class="form" id="wish-form">
       <div class="field">
         <label for="visitor">اسمك</label>
         <input id="visitor" name="entry.2005620554" type="text" placeholder="اكتب اسمك">
@@ -61,11 +58,8 @@
       <button class="button" type="submit">ابعت الرساله</button>
 
       <p class="form-note">الرسالة بتروح لأحمد لوحده، ومحدش تاني بيشوفها.</p>
-      <p class="form-note" id="thanks" hidden>وصلت! شكراً ليك.</p>
+      <p class="form-note" id="thanks" hidden>فتحتلك صفحة الفورم مليانة برسالتك، دوس إرسال هناك وخلاص.</p>
     </form>
-
-    <!-- An invisible frame: the answer goes in there, so this page never moves. -->
-    <iframe name="wish-target" title="hidden" style="display:none" tabindex="-1" aria-hidden="true"></iframe>
 
     <nav class="tags">
       <a class="tag" href="index.html">ارجع للبطاقة</a>
