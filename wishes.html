@@ -42,8 +42,9 @@
 
     <p class="wish">لو حابب تقول حاجة، سيبها مكتوبة على الورق.</p>
 
-    <!-- The form. Its two fields carry the two field names of Ahmed's own Google Form,
-         so the answer goes to his account and nobody else can read it. -->
+    <!-- A normal HTML form: two fields and a button.
+         The two field names below are the two fields of Ahmed's own Google Form,
+         so the wish reaches him and nobody else can read it. -->
     <form class="form" id="wish-form">
       <div class="field">
         <label for="visitor">اسمك</label>
@@ -57,9 +58,29 @@
 
       <button class="button" type="submit">ابعت الرساله</button>
 
-      <p class="form-note">الرسالة بتروح لأحمد لوحده، ومحدش تاني بيشوفها.</p>
-      <p class="form-note" id="thanks" hidden>فتحتلك صفحة الفورم مليانة برسالتك، دوس إرسال هناك وخلاص.</p>
+      <p class="form-note">الأمنية بتظهر على الشاشة دي، وبتوصل لأحمد كمان.</p>
     </form>
+
+    <h2 class="group-label">رسالتك وصلت قبل كده</h2>
+
+    <ul class="wish-list" id="wish-list">
+      <li class="wish-item">
+        <p>كل سنة وانت طيب، ويارب السنة الجاية تبقى أحلى من اللي فاتت.</p>
+        <span>— عاصم</span>
+      </li>
+      <li class="wish-item">
+        <p>أجمل حاجة فيك إنك بتضحك الناس من غير مجهود.</p>
+        <span>— محمد</span>
+      </li>
+      <li class="wish-item">
+        <p>عقبال ما نشوفك مبسوط في كل حاجة نفسك فيها.</p>
+        <span>— نور</span>
+      </li>
+      <li class="wish-item">
+        <p>أمنيتي ليك: راحة بال، وصحة، ووقت كفاية للناس اللي بتحبهم.</p>
+        <span>— عبدالرحمن</span>
+      </li>
+    </ul>
 
     <nav class="tags">
       <a class="tag" href="index.html">ارجع للبطاقة</a>
