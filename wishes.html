@@ -42,43 +42,30 @@
 
     <p class="wish">لو حابب تقول حاجة، سيبها مكتوبة على الورق.</p>
 
-    <!-- A normal HTML form: two fields and a button. No JavaScript. -->
-    <form class="form" id="wish-form">
+    <!-- The form sends the two answers straight to Ahmed's own Google Form.
+         The names entry.2005620554 and entry.1045781291 are that form's two fields. -->
+    <form class="form" id="wish-form"
+          action="https://docs.google.com/forms/d/e/1FAIpQLSenxKNClTZHu9IE5XAOcfikJsTHiFlwQVwfyZw5Qv56L0LPzA/formResponse"
+          method="POST"
+          target="wish-target">
       <div class="field">
         <label for="visitor">اسمك</label>
-        <input id="visitor" name="visitor" type="text" placeholder="اكتب اسمك">
+        <input id="visitor" name="entry.2005620554" type="text" placeholder="اكتب اسمك">
       </div>
 
       <div class="field">
         <label for="wish-text">رسالتك ل احمد</label>
-        <textarea id="wish-text" name="wish" rows="3" placeholder="اكتب أمنيتك هنا..."></textarea>
+        <textarea id="wish-text" name="entry.1045781291" rows="3" placeholder="اكتب أمنيتك هنا..."></textarea>
       </div>
 
       <button class="button" type="submit">ابعت الرساله</button>
 
-      <p class="form-note">الأمنية بتتحفظ على الجهاز ده بس، في المتصفح. مفيش سيرفر.</p>
+      <p class="form-note">الرسالة بتروح لأحمد لوحده، ومحدش تاني بيشوفها.</p>
+      <p class="form-note" id="thanks" hidden>وصلت! شكراً ليك.</p>
     </form>
 
-    <h2 class="group-label">رسالتك وصلت قبل كده</h2>
-
-    <ul class="wish-list" id="wish-list">
-      <li class="wish-item">
-        <p>كل سنة وانت طيب، ويارب السنة الجاية تبقى أحلى من اللي فاتت.</p>
-        <span>— عاصم</span>
-      </li>
-      <li class="wish-item">
-        <p>أجمل حاجة فيك إنك بتضحك الناس من غير مجهود.</p>
-        <span>— محمد</span>
-      </li>
-      <li class="wish-item">
-        <p>عقبال ما نشوفك مبسوط في كل حاجة نفسك فيها.</p>
-        <span>— نور</span>
-      </li>
-      <li class="wish-item">
-        <p>أمنيتي ليك: راحة بال، وصحة، ووقت كفاية للناس اللي بتحبهم.</p>
-        <span>— عبدالرحمن</span>
-      </li>
-    </ul>
+    <!-- An invisible frame: the answer goes in there, so this page never moves. -->
+    <iframe name="wish-target" title="hidden" style="display:none" tabindex="-1" aria-hidden="true"></iframe>
 
     <nav class="tags">
       <a class="tag" href="index.html">ارجع للبطاقة</a>
